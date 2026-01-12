@@ -22,7 +22,7 @@ This lab outlines how to implement a network share in an on-premise active direc
 2. Assign Permissions to Files 
 3. Verify Permissions via Domain User
 
-<h2>Managing Account Lockout with Group Policy:</h2>
+<h2>Creating a File Share</h2>
 
 <h4>Creating File Shares:</h4>
 
